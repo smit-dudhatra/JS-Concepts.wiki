@@ -7,7 +7,7 @@
 
 ## 📋 Table of Contents
 
-- [Official Signature](##official-signature)
+- [Official Signature](#official-signature)
 - [All Parameters](#all-parameters)
 - [Return Value](#return-value)
 - [All Signature Variations](#all-signature-variations)
