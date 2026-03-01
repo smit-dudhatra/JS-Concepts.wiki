@@ -19,7 +19,7 @@
 
 ---
 
-## ✍️ Official Signature
+## Official Signature
 
 ```js
 array.map(callbackFn)
@@ -59,7 +59,7 @@ array.map(function(currentValue, index, array) { ... }, thisArg)
 
 ---
 
-## 🔀 All Signature Variations
+##  All Signature Variations
 
 ```js
 // ── Variation 1: Arrow function — 1 param (most common) ──────────────────────
