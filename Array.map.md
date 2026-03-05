@@ -59,7 +59,7 @@ array.map(function(currentValue, index, array) { ... }, thisArg)
 > ❌ It **never** changes the array length.
 
 ---
-<a href="all-signature-variations"></a>
+<a name="all-signature-variations"></a>
 ##  All Signature Variations
 
 ```js
@@ -102,7 +102,7 @@ array.map(function(value, index, array) {
 ```
 
 ---
-<a href="all-code-examples"></a>
+<a name="all-code-examples"></a>
 ## 💻 All Code Examples
 
 ### ✅ Example 1 — Basic Transformation (numbers)
@@ -264,7 +264,7 @@ console.log(result);
 > 🧠 `map()` is chainable. Each `.map()` returns a new array that you can chain further.
 
 ---
-<a href="return-type-variations"></a>
+<a name="return-type-variations"></a>
 ## 🎨 Return Type Variations
 
 | Callback Returns      | Result Array Contains         | Example                                      |
@@ -277,7 +277,7 @@ console.log(result);
 | `undefined` (no return) | All `undefined`             | `[1,2].map(x => {x*2})` → `[undefined, undefined]` |
 
 ---
-<a href="edge-cases"></a>
+<a name="edge-cases"></a>
 ## ⚠️ Edge Cases
 
 ### 🔴 Edge Case 1 — Forgetting `return` in a block body
@@ -363,7 +363,7 @@ console.log(correct); // [10, 20, 30]
 ```
 
 ---
-<a href="tips--best-practices"></a>
+<a name="tips--best-practices"></a>
 ## 💡 Tips & Best Practices
 
 | Tip | Description |
@@ -378,7 +378,7 @@ console.log(correct); // [10, 20, 30]
 | ⚠️ `thisArg` needs regular function | Arrow functions don't bind `this` |
 
 ---
-<a href="quick-cheat-sheet"</a>
+<a name="quick-cheat-sheet"</a>
 ## 📌 Quick Cheat Sheet
 
 ```js
