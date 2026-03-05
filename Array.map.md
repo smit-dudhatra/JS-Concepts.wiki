@@ -378,7 +378,7 @@ console.log(correct); // [10, 20, 30]
 | ⚠️ `thisArg` needs regular function | Arrow functions don't bind `this` |
 
 ---
-<a name="quick-cheat-sheet"</a>
+<a name="quick-cheat-sheet"></a>
 ## 📌 Quick Cheat Sheet
 
 ```js
