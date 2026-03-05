@@ -18,7 +18,7 @@
 - [Quick Cheat Sheet](#quick-cheat-sheet)
 
 ---
-
+<a name="official-signature"></a>
 ## ✍️ Official Signature
 
 ```js
@@ -33,6 +33,7 @@ array.filter(function(element, index, array) { ... }, thisArg)
 
 ---
 
+<a name="all-parameters"></a>
 ## 📦 All Parameters
 
 | Parameter  | Type     | Required | Description                                              |
@@ -44,6 +45,7 @@ array.filter(function(element, index, array) { ... }, thisArg)
 
 ---
 
+<a name="return-value"></a>
 ## 🔁 Return Value
 
 | Scenario                          | Return Value                                         |
@@ -60,6 +62,7 @@ array.filter(function(element, index, array) { ... }, thisArg)
 
 ---
 
+<a name="all-signature-variations"></a>
 ## 🔀 All Signature Variations
 
 ```js
@@ -106,6 +109,7 @@ array.filter(Boolean); // removes all falsy values
 
 ---
 
+<a name="all-code-examples"></a>
 ## 💻 All Code Examples
 
 ### ✅ Example 1 — Filter Numbers by Condition
@@ -282,6 +286,7 @@ console.log(totalShippedRevenue); // 1011
 
 ---
 
+<a name="truthy-vs-falsy-reference"></a>
 ## ✅ Truthy vs Falsy Reference
 
 | Value           | Falsy? | Kept by `filter(Boolean)`? |
@@ -299,6 +304,7 @@ console.log(totalShippedRevenue); // 1011
 
 ---
 
+<a name="edge-cases"></a>
 ## ⚠️ Edge Cases
 
 ### 🔴 Edge Case 1 — Callback Returns Non-Boolean (Truthy/Falsy)
@@ -372,6 +378,7 @@ console.log(result); // [2, 4] — mutation may cause unpredictable behavior
 
 ---
 
+<a name="tips--best-practices"></a>
 ## 💡 Tips & Best Practices
 
 | Tip | Description |
@@ -387,6 +394,7 @@ console.log(result); // [2, 4] — mutation may cause unpredictable behavior
 
 ---
 
+<a name="quick-cheat-sheet"></a>
 ## 📌 Quick Cheat Sheet
 
 ```js
